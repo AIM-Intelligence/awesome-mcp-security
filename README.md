@@ -58,6 +58,8 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [AI agent identity: it's just OAuth](https://mayakaczorowski.com/blogs/ai-agent-authentication) - Discussion about Authentication for AI Agents. Mentions OAuth Fails for MCP based AI Agents.
 - [Model Context Protocol has prompt injection security problems](https://simonwillison.net/2025/Apr/9/mcp-prompt-injection/) - As more people start hacking around with implementations of MCP (the Model Context Protocol, a new standard for making tools available to LLM-powered systems) the security implications of tools built on that protocol are starting to come into focus.
 - [The hidden security threats of MCP—and how to mitigate them](https://www.merge.dev/blog/model-context-protocol-security) - Some of the biggest security threats to consider and how you can address them.
+- [NSA MCP Security Guidance (CSI_MCP_SECURITY), CVE-2025-49596 & OAuth CIMD vs. DCR Analysis](https://ontoloji.org/en/guides/nsa-mcp-security-advisory-cve-2025-49596-and-oauth-cimd-vs-dcr) - Breakdown of the five threat domains in the NSA/DoD MCP security advisory, loopback RCE, and MCP 2026-07-28 authorization controls.
+- [CIMD vs. DCR in MCP Registration: What Floods Still Remain](https://naditu.com/blog/cimd-vs-dcr-in-mcp-registration-and-fetch-flood-risks) - Analysis of outbound HTTPS metadata fetch amplification, PAR (RFC 9126) pre-auth fetches, wildcard domain budgets, and localhost callback impersonation under OAuth Client ID Metadata Documents.
 
 
 ## Other Awesome Projects
