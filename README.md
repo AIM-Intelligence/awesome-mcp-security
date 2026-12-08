@@ -48,6 +48,8 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [MCP-Shield](https://github.com/riseandignite/mcp-shield) - Scans your installed MCP servers and detects vulnerabilities like tool poisoning attacks, exfiltration channels and cross-origin escalations.
 - [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments/tree/main) - MCP Tool Poisoning Experiments
 - [MCP Guardian](https://github.com/eqtylab/mcp-guardian) - Manages your LLM assistant's access to MCP servers, handing you realtime control of your LLM's activity.
+- [OLEG x402 Security & Verification MCP](https://github.com/foredstudio/oleg-x402-tools) - Remote MCP server (`https://x402.fored.id/mcp`) offering 71 security/verification tools and 38+ x402 Base USDC APIs for DNS/TLS, HTTP security headers, X.509 inspection, OpenAPI linting, email anti-spoofing, and npm/PyPI/GitHub supply-chain audits.
+
 
 ## Articles and Blog Posts - 
 
