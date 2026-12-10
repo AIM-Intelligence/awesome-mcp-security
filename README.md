@@ -49,6 +49,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments/tree/main) - MCP Tool Poisoning Experiments
 - [MCP Guardian](https://github.com/eqtylab/mcp-guardian) - Manages your LLM assistant's access to MCP servers, handing you realtime control of your LLM's activity.
 
+- [mcprism](https://github.com/HUA503/mcprism) - Offline-first MCP security scanner for client configs, supported source code, and server metadata; static by default, with opt-in live capability listing (no tool calls), policy gates, and CI/SARIF reports.
 ## Articles and Blog Posts - 
 
 - [The Security Risks of Model Context Protocol (MCP)](https://www.pillar.security/blog/the-security-risks-of-model-context-protocol-mcp) - Analysis of OAuth token theft and prompt injection risks
