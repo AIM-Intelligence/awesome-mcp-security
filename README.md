@@ -20,6 +20,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - "Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions", 2025-03, [paper](https://arxiv.org/abs/2503.23278)
 - "MCP Safety Audit: LLMs with the Model Context Protocol Allow Major Security Exploits", 2025-04, [paper](https://arxiv.org/abs/2504.03767)
 - "Enterprise-Grade Security for the Model Context Protocol (MCP): Frameworks and Mitigation Strategies",2025-04, [paper](https://arxiv.org/pdf/2504.08623)
+- "Sorka: Deterministic Capability Mediation, Value-Level Provenance, and Offline-Verifiable Smart Receipts for Unmodified AI Agents", 2026-12, [paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7813358)
 
 ## Security Vulnerabilities
 
@@ -48,6 +49,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [MCP-Shield](https://github.com/riseandignite/mcp-shield) - Scans your installed MCP servers and detects vulnerabilities like tool poisoning attacks, exfiltration channels and cross-origin escalations.
 - [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments/tree/main) - MCP Tool Poisoning Experiments
 - [MCP Guardian](https://github.com/eqtylab/mcp-guardian) - Manages your LLM assistant's access to MCP servers, handing you realtime control of your LLM's activity.
+- [Sorka](https://github.com/Shipmate-agency/sorka) - Open-source (AGPL-3.0) single-binary Rust capability firewall and stdio/HTTP MCP proxy that seals credentials behind opaque handles, pins MCP tool manifests by SHA-256, enforces one-time value-level provenance passes, and outputs offline-verifiable cryptographic receipts.
 
 ## Articles and Blog Posts - 
 
