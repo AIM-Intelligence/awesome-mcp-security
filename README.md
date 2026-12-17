@@ -48,6 +48,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [MCP-Shield](https://github.com/riseandignite/mcp-shield) - Scans your installed MCP servers and detects vulnerabilities like tool poisoning attacks, exfiltration channels and cross-origin escalations.
 - [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments/tree/main) - MCP Tool Poisoning Experiments
 - [MCP Guardian](https://github.com/eqtylab/mcp-guardian) - Manages your LLM assistant's access to MCP servers, handing you realtime control of your LLM's activity.
+- - [AgentGuard](https://github.com/Ahmed-za55/agentguard) - Open-source (Apache-2.0) security auditor and CI gate for the Open Agentic Web (MVP Profile 0.3), verifying `agent-mcp.json` descriptors, `peer_policy`, and site manifest conformance via CLI or GitHub Action (`v1.0.0`).
 
 ## Articles and Blog Posts - 
 
