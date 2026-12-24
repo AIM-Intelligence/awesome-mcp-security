@@ -48,6 +48,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [MCP-Shield](https://github.com/riseandignite/mcp-shield) - Scans your installed MCP servers and detects vulnerabilities like tool poisoning attacks, exfiltration channels and cross-origin escalations.
 - [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments/tree/main) - MCP Tool Poisoning Experiments
 - [MCP Guardian](https://github.com/eqtylab/mcp-guardian) - Manages your LLM assistant's access to MCP servers, handing you realtime control of your LLM's activity.
+- [apqa-check](https://github.com/AlphaEnginev1/apqa-check) - Deterministic CLI, GitHub Action, and hosted MCP checker (`https://apqasecurity.com/mcp`) for passive MCP and OAuth 2.1 conformance verification (RFC 9728, RFC 8414, PKCE S256, and CORS).
 
 ## Articles and Blog Posts - 
 
