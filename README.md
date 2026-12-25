@@ -48,6 +48,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [MCP-Shield](https://github.com/riseandignite/mcp-shield) - Scans your installed MCP servers and detects vulnerabilities like tool poisoning attacks, exfiltration channels and cross-origin escalations.
 - [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments/tree/main) - MCP Tool Poisoning Experiments
 - [MCP Guardian](https://github.com/eqtylab/mcp-guardian) - Manages your LLM assistant's access to MCP servers, handing you realtime control of your LLM's activity.
+- [MCP-Seal](https://github.com/kentsmallt/mcp-seal) - MIT Python auditor for MCP `tools/list` manifests that flags tool-description poisoning and hidden Unicode, and detects silent tool-description changes (rug pulls) by comparing a live manifest against a sealed SHA-256 receipt.
 
 ## Articles and Blog Posts - 
 
