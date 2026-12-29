@@ -48,6 +48,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [MCP-Shield](https://github.com/riseandignite/mcp-shield) - Scans your installed MCP servers and detects vulnerabilities like tool poisoning attacks, exfiltration channels and cross-origin escalations.
 - [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments/tree/main) - MCP Tool Poisoning Experiments
 - [MCP Guardian](https://github.com/eqtylab/mcp-guardian) - Manages your LLM assistant's access to MCP servers, handing you realtime control of your LLM's activity.
+- [Hadj Studio Automation & Security Audit Kit](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) - Self-hosted security audit tooling and FastAPI/n8n workflow compliance checks for MCP servers and enterprise AI automations.
 
 ## Articles and Blog Posts - 
 
