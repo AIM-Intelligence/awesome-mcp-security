@@ -48,6 +48,8 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [MCP-Shield](https://github.com/riseandignite/mcp-shield) - Scans your installed MCP servers and detects vulnerabilities like tool poisoning attacks, exfiltration channels and cross-origin escalations.
 - [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments/tree/main) - MCP Tool Poisoning Experiments
 - [MCP Guardian](https://github.com/eqtylab/mcp-guardian) - Manages your LLM assistant's access to MCP servers, handing you realtime control of your LLM's activity.
+- [agent-config-guard](https://github.com/vovanmix-oss/agent-config-guard) - Zero-dependency static security, hook-injection, Trojan-Unicode, and OPSEC scanner for `.mcp.json`, `.claude/`, `.codex/`, and `AGENTS.md` with SARIF 2.1.0 output.
+- [vitest-mcp-conformance](https://github.com/vovanmix-oss/vitest-mcp-conformance) - Dual-revision (2025-11-25 & 2026-07-28) MCP wire-protocol and OAuth 2.1 DCR/PKCE conformance test runner with sanitized HAR 1.2 traces.
 
 ## Articles and Blog Posts - 
 
